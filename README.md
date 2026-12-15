@@ -1,14 +1,35 @@
-## Hello ! 👋
+# Rémi Guy
 
-Moi c'est Rémi. J'ai une formation d'ingénieur écologue, que je complète en me spécialisant dans la Data Science. 
-J'ai pour projet de travailler pour des projets de Machine Learning, en lien avec les sciences de la vie et du vivant 🧬🔬🌲.
+**Data Scientist | Machine Learning & Geospatial Data**
 
-Je compte répertorier ici différents projets, alors stay tuned !
+I am a Data Scientist with a background in environmental engineering, graduated from AgroParisTech and ENSAE Paris.
 
-Parmi les projets à venir 🌱 : 
-- 🌲 **Spatialisation de l'habitat de la gélinotte des bois à partir de données LiDAR** 
-- 🐦 **Reconnaissance de cris d'oiseaux**
-- 🧠 **Projets d'algorithmique (Gale-Shapley)**
-- 🐟 **Simulation de bancs de poissons**
-- ...
+I am particularly interested in applying machine learning, remote sensing and data science to real-world challenges in environmental science, energy and transportation.
 
+## Professional experience
+
+**RATP — Data Scientist Intern (2026)**
+
+Energy consumption modelling and transport supply optimization using machine learning and operations research.
+
+**French National Forest Office (ONF) — Research Intern (2024)**
+
+Forest habitat modelling using LiDAR data, spatial analysis and ecological modelling.
+
+## Technical skills
+
+`Python` · `R` · `SQL` · `Git` · `Databricks` · `MLflow` · `QGIS` · `ArcGIS`
+
+- Machine Learning & Deep Learning
+- Computer Vision & Remote Sensing
+- Geospatial Data Analysis
+- Time Series Forecasting
+- Operations Research
+
+## Selected projects
+
+**Forest Habitat Modelling** — Hazel grouse habitat modelling using airborne LiDAR data (repository not yet published).
+
+**Bird Sound Classification** — Deep learning for bird vocalization recognition using audio spectrograms.
+
+**Biodiversity Data Exploration** — Exploration and visualization of species occurrence data from GBIF.
