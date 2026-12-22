@@ -33,3 +33,21 @@ Forest habitat modelling using LiDAR data, spatial analysis and ecological model
 **Bird Sound Classification** — Deep learning for bird vocalization recognition using audio spectrograms.
 
 **Biodiversity Data Exploration** — Exploration and visualization of species occurrence data from GBIF.
+
+## Collaborative projects
+
+### [Credit Card Fraud Detection — ML Deployment](https://github.com/mathis-dumont/mise-en-production)
+
+ENSAE team project focused on deploying an XGBoost fraud detection model through a REST API, with an interactive web interface.
+
+- **Tech stack:** Python, XGBoost, FastAPI, Docker, Kubernetes, Argo CD, GitHub Actions, Quarto.
+- **My contributions:** data preparation, API improvements, Docker containerization, GitOps deployment configuration and development of the web interface.
+- [Selected contributions](https://github.com/mathis-dumont/mise-en-production/pulls?q=is%3Apr+author%3Aremi-guy) · [Deployment repository](https://github.com/remi-guy/mise-en-production-deployment)
+
+### [Horse Racing Prediction](https://github.com/mathis-dumont/horse-racing-prediction)
+
+Collaborative end-to-end machine learning project covering automated data ingestion, PostgreSQL storage, predictive modelling and a web application.
+
+- **Tech stack:** Python, PostgreSQL, XGBoost, FastAPI, Streamlit, Docker.
+- **My contributions:** ETL improvements, SQL constraints to prevent duplicate records, development of the initial web application and project documentation.
+- [Selected contributions](https://github.com/mathis-dumont/horse-racing-prediction/pulls?q=is%3Apr+author%3Aremi-guy)
