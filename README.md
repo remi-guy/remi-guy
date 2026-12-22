@@ -1,8 +1,8 @@
 # Rémi Guy
 
-**Data Scientist | Machine Learning & Geospatial Data**
+**Data Scientist | Environmental Scientist**
 
-I am a Data Scientist with a background in environmental engineering, graduated from AgroParisTech and ENSAE Paris.
+I am a Data Scientist with a background in environmental engineering and ecology, graduated from AgroParisTech and ENSAE Paris.
 
 I am particularly interested in applying machine learning, remote sensing and data science to real-world challenges in environmental science, energy and transportation.
 
@@ -18,13 +18,14 @@ Forest habitat modelling using LiDAR data, spatial analysis and ecological model
 
 ## Technical skills
 
-`Python` · `R` · `SQL` · `Git` · `Databricks` · `MLflow` · `QGIS` · `ArcGIS`
+`Python` · `R` · `SQL` · `Git` · `Databricks` · `MLflow` · `QGIS` · `ArcGIS`. `FastAPI`
 
 - Machine Learning & Deep Learning
 - Computer Vision & Remote Sensing
-- Geospatial Data Analysis
 - Time Series Forecasting
-- Operations Research
+- Operations Research : CP-SAT (OR-Tools)
+- Data engineering : PySpark, Databricks, Delta Lake, SQL
+- Data visualisation : FastAPI, Flask, Leaflet
 
 ## Selected projects
 
@@ -35,10 +36,6 @@ Forest habitat modelling using LiDAR data, spatial analysis and ecological model
 | [Traffic Sign Recognition & Robustness](https://github.com/remi-guy/traffic-sign) | Team project comparing deep learning architectures and their robustness to adversarial perturbations. | PyTorch, CNN, MLP, VAE |
 | [French Electoral Manifestos](https://github.com/remi-guy/nlp-project) | Collaborative topic modelling of historical electoral texts and analysis of their evolution. | Python, BERTopic, NLP |
 
-## Projects in preparation
-
-- **Forest Habitat Modelling:** habitat suitability for the hazel grouse using airborne LiDAR data (ONF internship; public version in preparation, subject to publication permissions).
-- **European Bee-eater Detection:** detection of bird vocalizations in audio recordings (public repository not yet available).
 
 ## Collaborative projects
 
