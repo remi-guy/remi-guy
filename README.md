@@ -28,11 +28,17 @@ Forest habitat modelling using LiDAR data, spatial analysis and ecological model
 
 ## Selected projects
 
-**Forest Habitat Modelling** — Hazel grouse habitat modelling using airborne LiDAR data (repository not yet published).
+| Project | Overview | Technologies |
+| --- | --- | --- |
+| [Mountain Birds in France](https://github.com/remi-guy/birds-france) | Interactive maps and visualizations of mountain bird occurrences, habitats and protected areas. | Python, geospatial data, JavaScript |
+| [Electricity Demand & Climate Risk](https://github.com/remi-guy/energy-risks) | Modelling the relationship between temperature and peak electricity demand in France. | Python, statistical modelling, time series |
+| [Traffic Sign Recognition & Robustness](https://github.com/remi-guy/traffic-sign) | Team project comparing deep learning architectures and their robustness to adversarial perturbations. | PyTorch, CNN, MLP, VAE |
+| [French Electoral Manifestos](https://github.com/remi-guy/nlp-project) | Collaborative topic modelling of historical electoral texts and analysis of their evolution. | Python, BERTopic, NLP |
 
-**Bird Sound Classification** — Deep learning for bird vocalization recognition using audio spectrograms.
+## Projects in preparation
 
-**Biodiversity Data Exploration** — Exploration and visualization of species occurrence data from GBIF.
+- **Forest Habitat Modelling:** habitat suitability for the hazel grouse using airborne LiDAR data (ONF internship; public version in preparation, subject to publication permissions).
+- **European Bee-eater Detection:** detection of bird vocalizations in audio recordings (public repository not yet available).
 
 ## Collaborative projects
 
